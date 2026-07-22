@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог про майнкрафт</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+     <h1>Блог про майнкрафт</h1>
+     <nav>
+        <a href="{{url_for('site')}}">главная страница</a>
+        <a href="{{url_for('cheats')}}">читкоды</a>
+        <a href="{{url_for('hacks')}}">лайхаки</a>
+        <a href="{{url_for('info')}}">информация про майнкрафт</a>
+        <a href="{{url_for('mods')}}">моды</a>
+     </nav>
+     {% block content %}
+
+     {% endblock %}
+</body>
+</html>

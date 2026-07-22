@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #222;
+    background-color: #ffffff;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #2d6a2d;
+    font-weight: bold;
+}
+
+.main-image {
+    max-width: 400px;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.mod {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.mod-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 20px;
+}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>моды на майнкрафт</h2>
+<p>Самые популярные моды в майнкрафт</p>
+<div class="mod">
+        <img src="{{ url_for('static', filename='images/Mod1.jpg') }}" alt="Mod1" class="mod-image">
+        <div>
+            <h3>LotsOMobs</h3>
+            <p>Данный мод Добавляет более 25 зверей.</p>
+            <p>Звери встречают в зависимость от их места обитания.</p>
+        </div>
+    </div>
+
+    <div class="mod">
+        <img src="{{ url_for('static', filename='images/just-mod.jpeg') }}" alt="Just Enough Items" class="mod-image">
+        <div>
+            <h3>Just Enough Items (JEI)</h3>
+            <p>Показывает все рецепты крафта прямо в игре.</p>
+            <p>Версии: 1.8 и новее.</p>
+            <p>Категория: удобство.</p>
+        </div>
+    </div>
+
+    <div class="mod">
+        <img src="{{ url_for('static', filename='images/biomes-o-plenty.jpg') }}" alt="Biomes O' Plenty" class="mod-image">
+        <div>
+            <h3>Biomes O' Plenty</h3>
+            <p>Добавляет много новых биомов в игру.</p>
+            <p>Версии: 1.7 и новее.</p>
+            <p>Категория: мир и генерация.</p>
+        </div>
+    </div>
+{% endblock %}
